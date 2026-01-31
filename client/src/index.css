@@ -1,0 +1,131 @@
+@import "tailwindcss";
+
+/* Custom CSS Variables for Theme */
+:root {
+  --primary: #0d7377;
+  --primary-dark: #0a5c5f;
+  --secondary: #14919b;
+  --accent: #32e0c4;
+  --bg-dark: #0f0f1a;
+  --bg-card: #1a1a2e;
+  --bg-card-hover: #252542;
+  --text-primary: #ffffff;
+  --text-secondary: #a0aec0;
+  --live-pulse: #ef4444;
+  --success: #10b981;
+  --warning: #f59e0b;
+}
+
+/* Light mode variables */
+.light {
+  --bg-dark: #f8fafc;
+  --bg-card: #ffffff;
+  --bg-card-hover: #f1f5f9;
+  --text-primary: #1e293b;
+  --text-secondary: #64748b;
+}
+
+/* Base styles */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  background: var(--bg-dark);
+  color: var(--text-primary);
+  min-height: 100vh;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-dark);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--primary);
+  border-radius: 4px;
+}
+
+/* Live pulse animation */
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+}
+
+.animate-pulse {
+  animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+/* Glassmorphism card */
+.glass-card {
+  background: linear-gradient(135deg, rgba(26, 26, 46, 0.9) 0%, rgba(37, 37, 66, 0.8) 100%);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 16px;
+  transition: all 0.3s ease;
+}
+
+.light .glass-card {
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.9) 0%, rgba(241, 245, 249, 0.8) 100%);
+  border: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.glass-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 20px 40px rgba(13, 115, 119, 0.2);
+}
+
+/* Gradient text */
+.gradient-text {
+  background: linear-gradient(135deg, var(--primary) 0%, var(--accent) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Score animation */
+@keyframes scoreChange {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.1);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+.score-update {
+  animation: scoreChange 0.3s ease;
+}
+
+/* Ball types */
+.ball {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.ball-run { background: linear-gradient(135deg, #374151 0%, #4b5563 100%); }
+.ball-boundary { background: linear-gradient(135deg, #059669 0%, #10b981 100%); }
+.ball-six { background: linear-gradient(135deg, #7c3aed 0%, #a78bfa 100%); }
+.ball-wicket { background: linear-gradient(135deg, #dc2626 0%, #ef4444 100%); }
+.ball-wide, .ball-noball { background: linear-gradient(135deg, #d97706 0%, #f59e0b 100%); }
+.ball-dot { background: linear-gradient(135deg, #1f2937 0%, #374151 100%); border: 2px solid #4b5563; }

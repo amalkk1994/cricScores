@@ -1,0 +1,1014 @@
+{
+    "matches": [
+        {
+            "id": "1",
+            "status": "live",
+            "matchType": "T20",
+            "venue": "Wankhede Stadium, Mumbai",
+            "series": {
+                "id": "ipl-2026",
+                "name": "Indian Premier League 2026"
+            },
+            "startTime": "2026-01-26T19:30:00+05:30",
+            "teams": {
+                "home": {
+                    "id": "mi",
+                    "name": "Mumbai Indians",
+                    "shortName": "MI",
+                    "color": "#004ba0"
+                },
+                "away": {
+                    "id": "csk",
+                    "name": "Chennai Super Kings",
+                    "shortName": "CSK",
+                    "color": "#ffcc00"
+                }
+            },
+            "innings": [
+                {
+                    "battingTeam": "csk",
+                    "runs": 187,
+                    "wickets": 5,
+                    "overs": 20.0,
+                    "runRate": 9.35,
+                    "extras": {
+                        "total": 12,
+                        "wides": 5,
+                        "noBalls": 2,
+                        "byes": 3,
+                        "legByes": 2
+                    }
+                },
+                {
+                    "battingTeam": "mi",
+                    "runs": 142,
+                    "wickets": 4,
+                    "overs": 15.3,
+                    "runRate": 9.16,
+                    "requiredRunRate": 10.33,
+                    "target": 188
+                }
+            ],
+            "currentInnings": 2,
+            "result": null,
+            "batting": [
+                {
+                    "name": "Rohit Sharma",
+                    "runs": 67,
+                    "balls": 42,
+                    "fours": 6,
+                    "sixes": 3,
+                    "strikeRate": 159.52,
+                    "isOnStrike": true,
+                    "status": "batting"
+                },
+                {
+                    "name": "Suryakumar Yadav",
+                    "runs": 34,
+                    "balls": 21,
+                    "fours": 4,
+                    "sixes": 1,
+                    "strikeRate": 161.90,
+                    "isOnStrike": false,
+                    "status": "batting"
+                }
+            ],
+            "bowling": [
+                {
+                    "name": "Deepak Chahar",
+                    "overs": 3.3,
+                    "maidens": 0,
+                    "runs": 32,
+                    "wickets": 1,
+                    "economy": 9.14,
+                    "isBowling": true
+                }
+            ],
+            "recentOvers": [
+                [
+                    "1",
+                    "4",
+                    "0",
+                    "W",
+                    "2",
+                    "1"
+                ],
+                [
+                    "6",
+                    "1",
+                    "2",
+                    "0",
+                    "4",
+                    "1"
+                ],
+                [
+                    "0",
+                    "1",
+                    "1"
+                ]
+            ],
+            "partnership": {
+                "runs": 89,
+                "balls": 52,
+                "batsman1": "Rohit Sharma",
+                "batsman2": "Suryakumar Yadav"
+            },
+            "commentary": [
+                {
+                    "over": 15.3,
+                    "ball": 3,
+                    "runs": 1,
+                    "text": "Chahar to Rohit, SINGLE! Punched through covers, easy single taken.",
+                    "timestamp": "2026-01-26T21:15:30+05:30"
+                },
+                {
+                    "over": 15.2,
+                    "ball": 2,
+                    "runs": 1,
+                    "text": "Chahar to SKY, SINGLE! Worked away to deep square leg.",
+                    "timestamp": "2026-01-26T21:14:45+05:30"
+                },
+                {
+                    "over": 15.1,
+                    "ball": 1,
+                    "runs": 0,
+                    "text": "Chahar to Rohit, no run. Good length delivery, defended back.",
+                    "timestamp": "2026-01-26T21:14:00+05:30"
+                },
+                {
+                    "over": 14.6,
+                    "ball": 6,
+                    "runs": 4,
+                    "text": "Jadeja to Rohit, FOUR! Cut away brilliantly past point!",
+                    "timestamp": "2026-01-26T21:12:30+05:30"
+                },
+                {
+                    "over": 14.5,
+                    "ball": 5,
+                    "runs": 0,
+                    "text": "Jadeja to Rohit, DOT. Beaten outside off, trying to drive.",
+                    "timestamp": "2026-01-26T21:12:00+05:30"
+                },
+                {
+                    "over": 14.4,
+                    "ball": 4,
+                    "runs": 2,
+                    "text": "Jadeja to SKY, TWO runs! Swept away fine, they come back for two.",
+                    "timestamp": "2026-01-26T21:11:15+05:30"
+                },
+                {
+                    "over": 14.3,
+                    "ball": 3,
+                    "runs": 6,
+                    "text": "Jadeja to SKY, SIX! Massive hit over long-on! The crowd goes wild!",
+                    "timestamp": "2026-01-26T21:10:30+05:30"
+                },
+                {
+                    "over": 14.2,
+                    "ball": 2,
+                    "runs": 1,
+                    "text": "Jadeja to Rohit, SINGLE! Worked to midwicket for an easy single.",
+                    "timestamp": "2026-01-26T21:09:45+05:30"
+                },
+                {
+                    "over": 14.1,
+                    "ball": 1,
+                    "runs": 4,
+                    "text": "Jadeja to SKY, FOUR! Reverse swept past short third man!",
+                    "timestamp": "2026-01-26T21:09:00+05:30"
+                }
+            ],
+            "scorecard": {
+                "innings1": {
+                    "battingTeam": "csk",
+                    "batting": [
+                        {
+                            "name": "Ruturaj Gaikwad",
+                            "runs": 72,
+                            "balls": 48,
+                            "fours": 8,
+                            "sixes": 2,
+                            "strikeRate": 150.0,
+                            "dismissal": "c Bumrah b Archer"
+                        },
+                        {
+                            "name": "Devon Conway",
+                            "runs": 45,
+                            "balls": 32,
+                            "fours": 5,
+                            "sixes": 1,
+                            "strikeRate": 140.62,
+                            "dismissal": "b Bumrah"
+                        },
+                        {
+                            "name": "Moeen Ali",
+                            "runs": 28,
+                            "balls": 18,
+                            "fours": 2,
+                            "sixes": 2,
+                            "strikeRate": 155.56,
+                            "dismissal": "c Pollard b Piyush"
+                        },
+                        {
+                            "name": "Shivam Dube",
+                            "runs": 22,
+                            "balls": 14,
+                            "fours": 1,
+                            "sixes": 2,
+                            "strikeRate": 157.14,
+                            "dismissal": "run out (SKY)"
+                        },
+                        {
+                            "name": "MS Dhoni",
+                            "runs": 12,
+                            "balls": 6,
+                            "fours": 1,
+                            "sixes": 1,
+                            "strikeRate": 200.0,
+                            "dismissal": "not out"
+                        },
+                        {
+                            "name": "Ravindra Jadeja",
+                            "runs": 4,
+                            "balls": 2,
+                            "fours": 0,
+                            "sixes": 0,
+                            "strikeRate": 200.0,
+                            "dismissal": "not out"
+                        }
+                    ],
+                    "bowling": [
+                        {
+                            "name": "Jasprit Bumrah",
+                            "overs": 4,
+                            "maidens": 0,
+                            "runs": 28,
+                            "wickets": 2,
+                            "economy": 7.0
+                        },
+                        {
+                            "name": "Jofra Archer",
+                            "overs": 4,
+                            "maidens": 0,
+                            "runs": 38,
+                            "wickets": 1,
+                            "economy": 9.5
+                        },
+                        {
+                            "name": "Piyush Chawla",
+                            "overs": 4,
+                            "maidens": 0,
+                            "runs": 42,
+                            "wickets": 1,
+                            "economy": 10.5
+                        },
+                        {
+                            "name": "Hardik Pandya",
+                            "overs": 4,
+                            "maidens": 0,
+                            "runs": 35,
+                            "wickets": 0,
+                            "economy": 8.75
+                        },
+                        {
+                            "name": "Krunal Pandya",
+                            "overs": 4,
+                            "maidens": 0,
+                            "runs": 32,
+                            "wickets": 0,
+                            "economy": 8.0
+                        }
+                    ],
+                    "fallOfWickets": [
+                        {
+                            "wicket": 1,
+                            "runs": 98,
+                            "over": 10.2,
+                            "batsman": "Devon Conway"
+                        },
+                        {
+                            "wicket": 2,
+                            "runs": 134,
+                            "over": 14.1,
+                            "batsman": "Ruturaj Gaikwad"
+                        },
+                        {
+                            "wicket": 3,
+                            "runs": 156,
+                            "over": 16.4,
+                            "batsman": "Moeen Ali"
+                        },
+                        {
+                            "wicket": 4,
+                            "runs": 172,
+                            "over": 18.2,
+                            "batsman": "Shivam Dube"
+                        },
+                        {
+                            "wicket": 5,
+                            "runs": 183,
+                            "over": 19.3,
+                            "batsman": "Ambati Rayudu"
+                        }
+                    ]
+                },
+                "innings2": {
+                    "battingTeam": "mi",
+                    "batting": [
+                        {
+                            "name": "Ishan Kishan",
+                            "runs": 18,
+                            "balls": 15,
+                            "fours": 2,
+                            "sixes": 1,
+                            "strikeRate": 120.0,
+                            "dismissal": "lbw b Theekshana"
+                        },
+                        {
+                            "name": "Rohit Sharma",
+                            "runs": 67,
+                            "balls": 42,
+                            "fours": 6,
+                            "sixes": 3,
+                            "strikeRate": 159.52,
+                            "dismissal": "batting"
+                        },
+                        {
+                            "name": "Tilak Varma",
+                            "runs": 8,
+                            "balls": 10,
+                            "fours": 1,
+                            "sixes": 0,
+                            "strikeRate": 80.0,
+                            "dismissal": "c Dhoni b Chahar"
+                        },
+                        {
+                            "name": "Suryakumar Yadav",
+                            "runs": 34,
+                            "balls": 21,
+                            "fours": 4,
+                            "sixes": 1,
+                            "strikeRate": 161.9,
+                            "dismissal": "batting"
+                        },
+                        {
+                            "name": "Tim David",
+                            "runs": 5,
+                            "balls": 4,
+                            "fours": 1,
+                            "sixes": 0,
+                            "strikeRate": 125.0,
+                            "dismissal": "c Conway b Jadeja"
+                        },
+                        {
+                            "name": "Hardik Pandya",
+                            "runs": 2,
+                            "balls": 3,
+                            "fours": 0,
+                            "sixes": 0,
+                            "strikeRate": 66.67,
+                            "dismissal": "b Theekshana"
+                        }
+                    ],
+                    "bowling": [
+                        {
+                            "name": "Deepak Chahar",
+                            "overs": 3.3,
+                            "maidens": 0,
+                            "runs": 32,
+                            "wickets": 1,
+                            "economy": 9.14
+                        },
+                        {
+                            "name": "Maheesh Theekshana",
+                            "overs": 4,
+                            "maidens": 0,
+                            "runs": 28,
+                            "wickets": 2,
+                            "economy": 7.0
+                        },
+                        {
+                            "name": "Ravindra Jadeja",
+                            "overs": 4,
+                            "maidens": 0,
+                            "runs": 34,
+                            "wickets": 1,
+                            "economy": 8.5
+                        },
+                        {
+                            "name": "Tushar Deshpande",
+                            "overs": 3,
+                            "maidens": 0,
+                            "runs": 32,
+                            "wickets": 0,
+                            "economy": 10.67
+                        },
+                        {
+                            "name": "Moeen Ali",
+                            "overs": 1,
+                            "maidens": 0,
+                            "runs": 12,
+                            "wickets": 0,
+                            "economy": 12.0
+                        }
+                    ],
+                    "fallOfWickets": [
+                        {
+                            "wicket": 1,
+                            "runs": 24,
+                            "over": 3.4,
+                            "batsman": "Ishan Kishan"
+                        },
+                        {
+                            "wicket": 2,
+                            "runs": 38,
+                            "over": 5.6,
+                            "batsman": "Tilak Varma"
+                        },
+                        {
+                            "wicket": 3,
+                            "runs": 48,
+                            "over": 7.2,
+                            "batsman": "Tim David"
+                        },
+                        {
+                            "wicket": 4,
+                            "runs": 53,
+                            "over": 8.4,
+                            "batsman": "Hardik Pandya"
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "id": "2",
+            "status": "live",
+            "matchType": "Test",
+            "venue": "Melbourne Cricket Ground",
+            "series": {
+                "id": "bgt-2026",
+                "name": "Border-Gavaskar Trophy 2025-26"
+            },
+            "startTime": "2026-01-26T05:00:00+05:30",
+            "day": 3,
+            "session": "2nd Session",
+            "teams": {
+                "home": {
+                    "id": "aus",
+                    "name": "Australia",
+                    "shortName": "AUS",
+                    "color": "#ffd700"
+                },
+                "away": {
+                    "id": "ind",
+                    "name": "India",
+                    "shortName": "IND",
+                    "color": "#138808"
+                }
+            },
+            "innings": [
+                {
+                    "battingTeam": "aus",
+                    "runs": 312,
+                    "wickets": 10,
+                    "overs": 98.4,
+                    "runRate": 3.16
+                },
+                {
+                    "battingTeam": "ind",
+                    "runs": 287,
+                    "wickets": 10,
+                    "overs": 89.2,
+                    "runRate": 3.21
+                },
+                {
+                    "battingTeam": "aus",
+                    "runs": 198,
+                    "wickets": 4,
+                    "overs": 52.0,
+                    "runRate": 3.81,
+                    "lead": 223
+                }
+            ],
+            "currentInnings": 3,
+            "result": null,
+            "batting": [
+                {
+                    "name": "Steve Smith",
+                    "runs": 78,
+                    "balls": 156,
+                    "fours": 8,
+                    "sixes": 0,
+                    "strikeRate": 50.0,
+                    "isOnStrike": true,
+                    "status": "batting"
+                },
+                {
+                    "name": "Travis Head",
+                    "runs": 45,
+                    "balls": 67,
+                    "fours": 7,
+                    "sixes": 1,
+                    "strikeRate": 67.16,
+                    "isOnStrike": false,
+                    "status": "batting"
+                }
+            ],
+            "bowling": [
+                {
+                    "name": "R Ashwin",
+                    "overs": 18,
+                    "maidens": 4,
+                    "runs": 52,
+                    "wickets": 2,
+                    "economy": 2.89,
+                    "isBowling": true
+                }
+            ],
+            "recentOvers": [
+                [
+                    "0",
+                    "0",
+                    "1",
+                    "0",
+                    "0",
+                    "0"
+                ],
+                [
+                    "0",
+                    "4",
+                    "0",
+                    "0",
+                    "1",
+                    "0"
+                ]
+            ],
+            "partnership": {
+                "runs": 112,
+                "balls": 198,
+                "batsman1": "Steve Smith",
+                "batsman2": "Travis Head"
+            },
+            "commentary": [
+                {
+                    "over": 52.0,
+                    "ball": 6,
+                    "runs": 0,
+                    "text": "Ashwin to Smith, DOT. Defended solidly to silly point.",
+                    "timestamp": "2026-01-26T12:30:00+05:30"
+                },
+                {
+                    "over": 51.5,
+                    "ball": 5,
+                    "runs": 0,
+                    "text": "Ashwin to Smith, DOT. Spinning away, left alone outside off.",
+                    "timestamp": "2026-01-26T12:29:00+05:30"
+                },
+                {
+                    "over": 51.4,
+                    "ball": 4,
+                    "runs": 1,
+                    "text": "Ashwin to Head, SINGLE! Pushed to mid-on for a quick single.",
+                    "timestamp": "2026-01-26T12:28:00+05:30"
+                }
+            ],
+            "scorecard": {
+                "innings1": {
+                    "battingTeam": "aus",
+                    "batting": [
+                        {
+                            "name": "Usman Khawaja",
+                            "runs": 65,
+                            "balls": 142,
+                            "fours": 7,
+                            "sixes": 0,
+                            "strikeRate": 45.77,
+                            "dismissal": "c Pant b Bumrah"
+                        },
+                        {
+                            "name": "Marnus Labuschagne",
+                            "runs": 89,
+                            "balls": 178,
+                            "fours": 11,
+                            "sixes": 0,
+                            "strikeRate": 50.0,
+                            "dismissal": "lbw b Ashwin"
+                        },
+                        {
+                            "name": "Steve Smith",
+                            "runs": 42,
+                            "balls": 98,
+                            "fours": 5,
+                            "sixes": 0,
+                            "strikeRate": 42.86,
+                            "dismissal": "c Rahul b Siraj"
+                        },
+                        {
+                            "name": "Travis Head",
+                            "runs": 72,
+                            "balls": 86,
+                            "fours": 10,
+                            "sixes": 2,
+                            "strikeRate": 83.72,
+                            "dismissal": "c Kohli b Bumrah"
+                        }
+                    ],
+                    "bowling": [
+                        {
+                            "name": "Jasprit Bumrah",
+                            "overs": 24,
+                            "maidens": 6,
+                            "runs": 68,
+                            "wickets": 4,
+                            "economy": 2.83
+                        },
+                        {
+                            "name": "Mohammed Siraj",
+                            "overs": 22,
+                            "maidens": 4,
+                            "runs": 78,
+                            "wickets": 2,
+                            "economy": 3.54
+                        },
+                        {
+                            "name": "R Ashwin",
+                            "overs": 28.4,
+                            "maidens": 8,
+                            "runs": 82,
+                            "wickets": 3,
+                            "economy": 2.86
+                        },
+                        {
+                            "name": "Ravindra Jadeja",
+                            "overs": 24,
+                            "maidens": 5,
+                            "runs": 72,
+                            "wickets": 1,
+                            "economy": 3.0
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "id": "3",
+            "status": "upcoming",
+            "matchType": "ODI",
+            "venue": "Eden Gardens, Kolkata",
+            "series": {
+                "id": "ind-eng-2026",
+                "name": "India vs England 2026"
+            },
+            "startTime": "2026-01-27T14:00:00+05:30",
+            "teams": {
+                "home": {
+                    "id": "ind",
+                    "name": "India",
+                    "shortName": "IND",
+                    "color": "#138808"
+                },
+                "away": {
+                    "id": "eng",
+                    "name": "England",
+                    "shortName": "ENG",
+                    "color": "#cf142b"
+                }
+            },
+            "innings": [],
+            "currentInnings": 0,
+            "result": null
+        },
+        {
+            "id": "4",
+            "status": "finished",
+            "matchType": "T20",
+            "venue": "Sydney Cricket Ground",
+            "series": {
+                "id": "bbl-2026",
+                "name": "Big Bash League 2025-26"
+            },
+            "startTime": "2026-01-25T18:00:00+05:30",
+            "teams": {
+                "home": {
+                    "id": "ssx",
+                    "name": "Sydney Sixers",
+                    "shortName": "SXS",
+                    "color": "#e91e63"
+                },
+                "away": {
+                    "id": "mst",
+                    "name": "Melbourne Stars",
+                    "shortName": "STA",
+                    "color": "#4caf50"
+                }
+            },
+            "innings": [
+                {
+                    "battingTeam": "ssx",
+                    "runs": 178,
+                    "wickets": 6,
+                    "overs": 20.0,
+                    "runRate": 8.9
+                },
+                {
+                    "battingTeam": "mst",
+                    "runs": 165,
+                    "wickets": 8,
+                    "overs": 20.0,
+                    "runRate": 8.25
+                }
+            ],
+            "currentInnings": 2,
+            "result": {
+                "winner": "ssx",
+                "winnerName": "Sydney Sixers",
+                "margin": 13,
+                "marginType": "runs",
+                "summary": "Sydney Sixers won by 13 runs"
+            },
+            "scorecard": {
+                "innings1": {
+                    "battingTeam": "ssx",
+                    "batting": [
+                        {
+                            "name": "Josh Philippe",
+                            "runs": 58,
+                            "balls": 38,
+                            "fours": 6,
+                            "sixes": 2,
+                            "strikeRate": 152.63,
+                            "dismissal": "c Zampa b Coulter-Nile"
+                        },
+                        {
+                            "name": "Moises Henriques",
+                            "runs": 45,
+                            "balls": 32,
+                            "fours": 4,
+                            "sixes": 2,
+                            "strikeRate": 140.62,
+                            "dismissal": "b Haris Rauf"
+                        },
+                        {
+                            "name": "James Vince",
+                            "runs": 42,
+                            "balls": 28,
+                            "fours": 5,
+                            "sixes": 1,
+                            "strikeRate": 150.0,
+                            "dismissal": "run out (Stoinis)"
+                        }
+                    ],
+                    "bowling": [
+                        {
+                            "name": "Haris Rauf",
+                            "overs": 4,
+                            "maidens": 0,
+                            "runs": 35,
+                            "wickets": 2,
+                            "economy": 8.75
+                        },
+                        {
+                            "name": "Adam Zampa",
+                            "overs": 4,
+                            "maidens": 0,
+                            "runs": 28,
+                            "wickets": 1,
+                            "economy": 7.0
+                        }
+                    ]
+                },
+                "innings2": {
+                    "battingTeam": "mst",
+                    "batting": [
+                        {
+                            "name": "Marcus Stoinis",
+                            "runs": 52,
+                            "balls": 35,
+                            "fours": 4,
+                            "sixes": 3,
+                            "strikeRate": 148.57,
+                            "dismissal": "c Philippe b Abbott"
+                        },
+                        {
+                            "name": "Glenn Maxwell",
+                            "runs": 38,
+                            "balls": 22,
+                            "fours": 3,
+                            "sixes": 3,
+                            "strikeRate": 172.73,
+                            "dismissal": "b Starc"
+                        }
+                    ],
+                    "bowling": [
+                        {
+                            "name": "Mitchell Starc",
+                            "overs": 4,
+                            "maidens": 0,
+                            "runs": 28,
+                            "wickets": 3,
+                            "economy": 7.0
+                        },
+                        {
+                            "name": "Sean Abbott",
+                            "overs": 4,
+                            "maidens": 0,
+                            "runs": 32,
+                            "wickets": 2,
+                            "economy": 8.0
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "id": "5",
+            "status": "upcoming",
+            "matchType": "T20",
+            "venue": "Dubai International Stadium",
+            "series": {
+                "id": "psl-2026",
+                "name": "Pakistan Super League 2026"
+            },
+            "startTime": "2026-01-28T20:00:00+05:30",
+            "teams": {
+                "home": {
+                    "id": "lq",
+                    "name": "Lahore Qalandars",
+                    "shortName": "LQ",
+                    "color": "#00a651"
+                },
+                "away": {
+                    "id": "pz",
+                    "name": "Peshawar Zalmi",
+                    "shortName": "PZ",
+                    "color": "#ffd700"
+                }
+            },
+            "innings": [],
+            "currentInnings": 0,
+            "result": null
+        },
+        {
+            "id": "6",
+            "status": "finished",
+            "matchType": "ODI",
+            "venue": "Lord's Cricket Ground, London",
+            "series": {
+                "id": "cwc-2026",
+                "name": "ICC Cricket World Cup 2026"
+            },
+            "startTime": "2026-01-20T15:30:00+05:30",
+            "teams": {
+                "home": {
+                    "id": "eng",
+                    "name": "England",
+                    "shortName": "ENG",
+                    "color": "#cf142b"
+                },
+                "away": {
+                    "id": "nz",
+                    "name": "New Zealand",
+                    "shortName": "NZ",
+                    "color": "#000000"
+                }
+            },
+            "innings": [
+                {
+                    "battingTeam": "nz",
+                    "runs": 298,
+                    "wickets": 8,
+                    "overs": 50.0,
+                    "runRate": 5.96
+                },
+                {
+                    "battingTeam": "eng",
+                    "runs": 302,
+                    "wickets": 5,
+                    "overs": 48.2,
+                    "runRate": 6.25
+                }
+            ],
+            "currentInnings": 2,
+            "result": {
+                "winner": "eng",
+                "winnerName": "England",
+                "margin": 5,
+                "marginType": "wickets",
+                "summary": "England won by 5 wickets"
+            }
+        }
+    ],
+    "series": [
+        {
+            "id": "ipl-2026",
+            "name": "Indian Premier League 2026",
+            "shortName": "IPL 2026",
+            "type": "T20",
+            "startDate": "2026-03-22",
+            "endDate": "2026-05-26",
+            "status": "upcoming",
+            "matchCount": 74,
+            "teams": [
+                "MI",
+                "CSK",
+                "RCB",
+                "KKR",
+                "DC",
+                "PBKS",
+                "RR",
+                "SRH",
+                "GT",
+                "LSG"
+            ]
+        },
+        {
+            "id": "bgt-2026",
+            "name": "Border-Gavaskar Trophy 2025-26",
+            "shortName": "BGT 2025-26",
+            "type": "Test",
+            "startDate": "2025-11-22",
+            "endDate": "2026-01-30",
+            "status": "ongoing",
+            "matchCount": 5,
+            "teams": [
+                "AUS",
+                "IND"
+            ]
+        },
+        {
+            "id": "ind-eng-2026",
+            "name": "India vs England 2026",
+            "shortName": "IND v ENG 2026",
+            "type": "Mixed",
+            "startDate": "2026-01-25",
+            "endDate": "2026-02-15",
+            "status": "ongoing",
+            "matchCount": 8,
+            "teams": [
+                "IND",
+                "ENG"
+            ]
+        },
+        {
+            "id": "bbl-2026",
+            "name": "Big Bash League 2025-26",
+            "shortName": "BBL 15",
+            "type": "T20",
+            "startDate": "2025-12-07",
+            "endDate": "2026-01-27",
+            "status": "ongoing",
+            "matchCount": 61,
+            "teams": [
+                "SXS",
+                "STA",
+                "THU",
+                "HUR",
+                "STR",
+                "SCO",
+                "HEA",
+                "REN"
+            ]
+        },
+        {
+            "id": "psl-2026",
+            "name": "Pakistan Super League 2026",
+            "shortName": "PSL 11",
+            "type": "T20",
+            "startDate": "2026-02-04",
+            "endDate": "2026-03-15",
+            "status": "upcoming",
+            "matchCount": 34,
+            "teams": [
+                "LQ",
+                "PZ",
+                "IU",
+                "KK",
+                "QG",
+                "MS"
+            ]
+        },
+        {
+            "id": "cwc-2026",
+            "name": "ICC Cricket World Cup 2026",
+            "shortName": "CWC 2026",
+            "type": "ODI",
+            "startDate": "2026-10-05",
+            "endDate": "2026-11-19",
+            "status": "upcoming",
+            "matchCount": 48,
+            "teams": [
+                "IND",
+                "AUS",
+                "ENG",
+                "NZ",
+                "PAK",
+                "SA",
+                "WI",
+                "SL",
+                "BAN",
+                "AFG"
+            ]
+        }
+    ]
+}
