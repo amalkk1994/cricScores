@@ -1,4 +1,4 @@
-const matchData = require('../data/matches.json');
+const seriesQueries = require('../models/seriesQueries');
 
 // Normalize series data
 const normalizeSeries = (series) => ({
@@ -14,26 +14,12 @@ const normalizeSeries = (series) => ({
 });
 
 // Get all series
-exports.getAllSeries = (req, res) => {
+exports.getAllSeries = async (req, res) => {
     try {
         const { status, type } = req.query;
-        let series = matchData.series;
-
-        // Filter by status if provided
-        if (status && ['ongoing', 'upcoming', 'completed'].includes(status)) {
-            series = series.filter(s => s.status === status);
-        }
-
-        // Filter by type if provided
-        if (type && ['Test', 'ODI', 'T20', 'Mixed'].includes(type)) {
-            series = series.filter(s => s.type === type);
-        }
+        const series = await seriesQueries.getAllSeries(status, type);
 
         const normalizedSeries = series.map(normalizeSeries);
-
-        // Sort: ongoing first, then upcoming, then completed
-        const sortOrder = { ongoing: 0, upcoming: 1, completed: 2 };
-        normalizedSeries.sort((a, b) => sortOrder[a.status] - sortOrder[b.status]);
 
         res.json({
             success: true,
@@ -42,42 +28,31 @@ exports.getAllSeries = (req, res) => {
             timestamp: new Date().toISOString()
         });
     } catch (error) {
+        console.error('Error fetching series:', error);
         res.status(500).json({ success: false, error: error.message });
     }
 };
 
 // Get series by ID
-exports.getSeriesById = (req, res) => {
+exports.getSeriesById = async (req, res) => {
     try {
         const { id } = req.params;
-        const series = matchData.series.find(s => s.id === id);
+        const series = await seriesQueries.getSeriesById(id);
 
         if (!series) {
             return res.status(404).json({ success: false, error: 'Series not found' });
         }
 
-        // Get matches for this series
-        const seriesMatches = matchData.matches
-            .filter(m => m.series.id === id)
-            .map(m => ({
-                id: m.id,
-                status: m.status,
-                matchType: m.matchType,
-                venue: m.venue,
-                startTime: m.startTime,
-                teams: m.teams,
-                result: m.result
-            }));
-
         res.json({
             success: true,
             data: {
                 ...normalizeSeries(series),
-                matches: seriesMatches
+                matches: series.matches
             },
             timestamp: new Date().toISOString()
         });
     } catch (error) {
+        console.error('Error fetching series:', error);
         res.status(500).json({ success: false, error: error.message });
     }
 };

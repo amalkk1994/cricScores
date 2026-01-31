@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { useParams, Link } from 'react-router-dom';
-import { useMatchDetails } from '../hooks/useMatchDetails';
+import { useLiveMatch } from '../hooks/useLiveMatch';
 import MatchStatus from '../components/MatchStatus';
 import TeamInfo from '../components/TeamInfo';
 import Commentary from '../components/Commentary';
@@ -11,8 +11,32 @@ import Error from '../components/Error';
 
 const MatchDetails = () => {
     const { id } = useParams();
-    const { match, loading, error, refetch } = useMatchDetails(id);
+    const { match, loading, error, refetch, connectionStatus, isLive } = useLiveMatch(id);
     const [activeTab, setActiveTab] = useState('commentary');
+
+    // Connection status indicator component
+    const ConnectionIndicator = () => {
+        if (match?.status !== 'live') return null;
+
+        const statusConfig = {
+            connected: { color: 'bg-green-500', text: '● Live', animate: true },
+            connecting: { color: 'bg-yellow-500', text: '◌ Connecting...', animate: false },
+            reconnecting: { color: 'bg-orange-500', text: '↻ Reconnecting...', animate: false },
+            polling: { color: 'bg-blue-500', text: '○ Polling', animate: false },
+            error: { color: 'bg-red-500', text: '✕ Disconnected', animate: false }
+        };
+
+        const config = statusConfig[connectionStatus] || statusConfig.connecting;
+
+        return (
+            <span className={`inline-flex items-center gap-1.5 text-xs px-2 py-1 rounded-full ${config.color} text-white`}>
+                {config.animate && (
+                    <span className="w-2 h-2 bg-white rounded-full animate-pulse"></span>
+                )}
+                {config.text}
+            </span>
+        );
+    };
 
     if (loading && !match) {
         return <Loading message="Loading match details..." />;
@@ -69,11 +93,7 @@ const MatchDetails = () => {
             <div className="glass-card p-6 mb-6">
                 <div className="flex flex-wrap items-center justify-between gap-4 mb-4">
                     <MatchStatus status={status} matchType={matchType} />
-                    {status === 'live' && (
-                        <span className="text-xs text-[var(--text-secondary)] animate-pulse">
-                            🔄 Auto-updating every 10s
-                        </span>
-                    )}
+                    <ConnectionIndicator />
                 </div>
 
                 <div className="mb-4">
@@ -170,8 +190,8 @@ const MatchDetails = () => {
                         key={tab.id}
                         onClick={() => setActiveTab(tab.id)}
                         className={`px-6 py-3 rounded-xl font-medium whitespace-nowrap transition-all duration-300 ${activeTab === tab.id
-                                ? 'bg-[var(--primary)] text-white shadow-lg shadow-[var(--primary)]/30'
-                                : 'bg-[var(--bg-card)] text-[var(--text-secondary)] hover:bg-[var(--bg-card-hover)] border border-white/10'
+                            ? 'bg-[var(--primary)] text-white shadow-lg shadow-[var(--primary)]/30'
+                            : 'bg-[var(--bg-card)] text-[var(--text-secondary)] hover:bg-[var(--bg-card-hover)] border border-white/10'
                             }`}
                     >
                         {tab.label}

@@ -1,4 +1,4 @@
-const matchData = require('../data/matches.json');
+const matchQueries = require('../models/matchQueries');
 
 // Simulate live score changes for demo purposes
 const simulateLiveScore = (match) => {
@@ -6,7 +6,7 @@ const simulateLiveScore = (match) => {
 
     // Clone match to avoid mutating original data
     const updatedMatch = JSON.parse(JSON.stringify(match));
-    const currentInnings = updatedMatch.innings[updatedMatch.currentInnings - 1];
+    const currentInnings = updatedMatch.innings?.[updatedMatch.currentInnings - 1];
 
     if (currentInnings) {
         // Random ball outcome simulation
@@ -69,25 +69,16 @@ const normalizeMatch = (match, includeFull = false) => {
 };
 
 // Get all matches
-exports.getAllMatches = (req, res) => {
+exports.getAllMatches = async (req, res) => {
     try {
         const { status } = req.query;
-        let matches = matchData.matches;
-
-        // Filter by status if provided
-        if (status && ['live', 'upcoming', 'finished'].includes(status)) {
-            matches = matches.filter(m => m.status === status);
-        }
+        let matches = await matchQueries.getAllMatches(status);
 
         // Simulate live score updates
         const normalizedMatches = matches.map(match => {
             const updatedMatch = match.status === 'live' ? simulateLiveScore(match) : match;
             return normalizeMatch(updatedMatch, false);
         });
-
-        // Sort: live first, then upcoming, then finished
-        const sortOrder = { live: 0, upcoming: 1, finished: 2 };
-        normalizedMatches.sort((a, b) => sortOrder[a.status] - sortOrder[b.status]);
 
         res.json({
             success: true,
@@ -96,15 +87,16 @@ exports.getAllMatches = (req, res) => {
             timestamp: new Date().toISOString()
         });
     } catch (error) {
+        console.error('Error fetching matches:', error);
         res.status(500).json({ success: false, error: error.message });
     }
 };
 
 // Get match by ID
-exports.getMatchById = (req, res) => {
+exports.getMatchById = async (req, res) => {
     try {
         const { id } = req.params;
-        const match = matchData.matches.find(m => m.id === id);
+        const match = await matchQueries.getMatchById(id);
 
         if (!match) {
             return res.status(404).json({ success: false, error: 'Match not found' });
@@ -120,6 +112,7 @@ exports.getMatchById = (req, res) => {
             timestamp: new Date().toISOString()
         });
     } catch (error) {
+        console.error('Error fetching match:', error);
         res.status(500).json({ success: false, error: error.message });
     }
 };
